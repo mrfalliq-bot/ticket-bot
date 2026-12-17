@@ -1,0 +1,22 @@
+{
+  "settings": {
+    "weekly_summary": true
+  },
+  "watches": [
+    {
+      "id": "hyrox",
+      "type": "items",
+      "name": "HYROX races",
+      "url": "https://hyrox.com/find-my-race/",
+      "link_pattern": "/event/",
+      "keywords": ["Kuala Lumpur", "Singapore", "Taipei", "Bangkok", "Jakarta"],
+      "hot_words": ["Buy Tickets", "Tickets on sale", "On sale"]
+    },
+    {
+      "id": "hyrox-kl-news",
+      "type": "news",
+      "name": "News: HYROX Kuala Lumpur tickets",
+      "query": "HYROX Kuala Lumpur tickets"
+    }
+  ]
+}
