@@ -9,8 +9,18 @@
       "name": "HYROX races",
       "url": "https://hyrox.com/find-my-race/",
       "link_pattern": "/event/",
-      "keywords": ["Kuala Lumpur", "Singapore", "Taipei", "Bangkok", "Jakarta"],
-      "hot_words": ["Buy Tickets", "Tickets on sale", "On sale"]
+      "keywords": [
+        "Kuala Lumpur",
+        "Singapore",
+        "Taipei",
+        "Bangkok",
+        "Jakarta"
+      ],
+      "hot_words": [
+        "Buy Tickets",
+        "Tickets on sale",
+        "On sale"
+      ]
     },
     {
       "id": "hyrox-kl-news",
