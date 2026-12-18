@@ -62,7 +62,7 @@
         "https://hyrox.com/event/hyrox-lyon-s26-27": "LYS HYROX LYON 12. May. 2027 – 16. May. 2027 Find out more",
         "https://hyrox.com/event/hyrox-incheon": "ICN BYD HYROX Incheon 13. May. 2027 – 16. May. 2027 Buy Tickets",
         "https://hyrox.com/event/hyrox-san-diego-26-27": "SAN EōS Fitness HYROX San Diego 13. May. 2027 – 16. May. 2027 Buy Tickets",
-        "https://hyrox.com/event/hyrox-singapore-2": "SGP AIA HYROX SINGAPORE 14. May. 2027 – 16. May. 2027",
+        "https://hyrox.com/event/hyrox-singapore-2": "SGP AIA HYROX SINGAPORE 14. May. 2027 – 16. May. 2027 Find out more",
         "https://hyrox.com/event/hyrox-youngstars-lyon-2": "LYN HYROX Youngstars Lyon 16. May. 2027 Find out more",
         "https://hyrox.com/event/hyrox-bengaluru": "BLR Hyrox Bengaluru 19. May. 2027 – 23. May. 2027 Find out more",
         "https://hyrox.com/event/hyrox-cardiff-2": "CWL HYROX Cardiff 20. May. 2027 – 29. May. 2027 Find out more",
@@ -83,13 +83,14 @@
         "Jakarta",
         "hong kong"
       ],
-      "summary": "6 matching item(s):\n• HKG AIA HYROX Hong Kong 7. Jan. 2027 – 10. Jan. 2027 Buy Tickets\n• HKG HYROX Youngstars Hong Kong 9. Jan. 2027 – 10. Jan. 2027 Buy Tickets\n• BKK BYD HYROX Bangkok 11. Feb. 2027 – 14. Feb. 2027 Buy Tickets\n• TPE HYROX Taipei 12. Mar. 2027 – 14. Mar. 2027 Buy Tickets\n• SGP AIA HYROX SINGAPORE 14. May. 2027 – 16. May. 2027\n• HKG PUMA HYROX World Championships Hong Kong 10. Jun. 2027 – 13. Jun. 2027 Find out more",
+      "summary": "6 matching item(s):\n• HKG AIA HYROX Hong Kong 7. Jan. 2027 – 10. Jan. 2027 Buy Tickets\n• HKG HYROX Youngstars Hong Kong 9. Jan. 2027 – 10. Jan. 2027 Buy Tickets\n• BKK BYD HYROX Bangkok 11. Feb. 2027 – 14. Feb. 2027 Buy Tickets\n• TPE HYROX Taipei 12. Mar. 2027 – 14. Mar. 2027 Buy Tickets\n• SGP AIA HYROX SINGAPORE 14. May. 2027 – 16. May. 2027 Find out more\n• HKG PUMA HYROX World Championships Hong Kong 10. Jun. 2027 – 13. Jun. 2027 Find out more",
       "ready": true
     },
     "hyrox-kl-news": {
       "seen": [
         "4ef7c98a3f",
         "47c1bfa820",
+        "895cd97ab8",
         "35dc2f3b23",
         "71f4150f22",
         "bb40d1d619",
@@ -139,7 +140,6 @@
         "002298c073",
         "f3435fad2b",
         "d5d2027461",
-        "895cd97ab8",
         "11f59ce351",
         "0b29ab1a61",
         "3eb79a885f",
