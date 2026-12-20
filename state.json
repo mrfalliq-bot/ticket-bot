@@ -68,7 +68,7 @@
         "https://hyrox.com/event/hyrox-cardiff-2": "CWL HYROX Cardiff 20. May. 2027 – 29. May. 2027 Find out more",
         "https://hyrox.com/event/hyrox-portland-26-27": "PDX The Feed HYROX Portland 21. May. 2027 – 23. May. 2027 Buy Tickets",
         "https://hyrox.com/event/gillette-hyrox-berlin": "BER Gillette HYROX Berlin 21. May. 2027 – 30. May. 2027 Find out more",
-        "https://hyrox.com/event/bbva-hyrox-leon": "BJX BBVA HYROX LEON 22. May. 2027 – 23. May. 2027 Find out more",
+        "https://hyrox.com/event/bbva-hyrox-leon": "BJX BBVA HYROX LEON 22. May. 2027 – 23. May. 2027 Buy Tickets",
         "https://hyrox.com/event/cisalfa-hyrox-rimini": "RIM HYROX Rimini 27. May. 2027 – 30. May. 2027 Find out more",
         "https://hyrox.com/event/hyrox-riga": "RIX HYROX RIGA 28. May. 2027 – 30. May. 2027 Find out more",
         "https://hyrox.com/event/hyrox-youngstars-berlin": "BER HYROX Youngstars Berlin 29. May. 2027 Find out more",
@@ -84,9 +84,7 @@
         "hong kong"
       ],
       "summary": "6 matching item(s):\n• HKG AIA HYROX Hong Kong 7. Jan. 2027 – 10. Jan. 2027 Buy Tickets\n• HKG HYROX Youngstars Hong Kong 9. Jan. 2027 – 10. Jan. 2027 Buy Tickets\n• BKK BYD HYROX Bangkok 11. Feb. 2027 – 14. Feb. 2027 Buy Tickets\n• TPE HYROX Taipei 12. Mar. 2027 – 14. Mar. 2027 Buy Tickets\n• SGP AIA HYROX SINGAPORE 14. May. 2027 – 16. May. 2027 Find out more\n• HKG PUMA HYROX World Championships Hong Kong 10. Jun. 2027 – 13. Jun. 2027 Find out more",
-      "ready": true,
-      "fails": 4,
-      "error": "429 Client Error: Too Many Requests for url: https://hyrox.com/find-my-race/"
+      "ready": true
     },
     "hyrox-kl-news": {
       "seen": [
@@ -121,11 +119,11 @@
         "515105e51a",
         "adc70b556b",
         "50bc38e871",
+        "68b4ebc2a0",
         "8527b277ba",
         "5298cb68ef",
         "f1b769f897",
         "2c55843048",
-        "68b4ebc2a0",
         "fff18dd317",
         "c3cc125315",
         "3adab6b2fa",
