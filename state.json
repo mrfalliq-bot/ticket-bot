@@ -149,7 +149,9 @@
         "7a33258ea7"
       ],
       "summary": "latest: Part race, part party, Malaysia’s first Hyrox in KL is contagious - Malay Mail",
-      "ready": true
+      "ready": true,
+      "fails": 1,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=HYROX+Kuala+Lumpur+tickets&hl=en-MY&gl=MY&ceid=MY:en"
     }
   },
   "week": "2026-W52",
