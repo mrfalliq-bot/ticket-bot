@@ -2,11 +2,7 @@
   "watches": {
     "hyrox": {
       "items": {
-        "https://hyrox.com/event/hyrox-paris-s26-27": "PAR FITNESS PARK HYROX PARIS 12. Dec. 2026 – 20. Dec. 2026 Buy Tickets",
-        "https://hyrox.com/event/hyrox-gent": "GNT HYROX Gent 17. Dec. 2026 – 20. Dec. 2026 Buy Tickets",
         "https://hyrox.com/event/hyrox-vancouver": "YVR HYROX Vancouver 17. Dec. 2026 – 20. Dec. 2026 Buy Tickets",
-        "https://hyrox.com/event/hyrox-helsinki-2": "HEL HYROX HELSINKI I 18. Dec. 2026 – 20. Dec. 2026 Buy Tickets",
-        "https://hyrox.com/event/hyrox-youngstars-paris": "PAR HYROX Youngstars Paris 19. Dec. 2026 – 20. Dec. 2026 Buy Tickets",
         "https://hyrox.com/event/hyrox-hong-kong": "HKG AIA HYROX Hong Kong 7. Jan. 2027 – 10. Jan. 2027 Buy Tickets",
         "https://hyrox.com/event/hyrox-youngstars-hong-kong": "HKG HYROX Youngstars Hong Kong 9. Jan. 2027 – 10. Jan. 2027 Buy Tickets",
         "https://hyrox.com/event/hyrox-noida": "NDA Muscleblaze Hyrox Noida 16. Jan. 2027 – 17. Jan. 2027 Buy Tickets",
@@ -97,8 +93,8 @@
         "20212b0ade",
         "f064bc8bcf",
         "d5d2027461",
-        "c6b008db51",
         "a48be77b58",
+        "c6b008db51",
         "bc64e4640b",
         "ad5c64e568",
         "965c7b01d2",
