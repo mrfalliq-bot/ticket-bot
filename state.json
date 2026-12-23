@@ -79,7 +79,9 @@
         "hong kong"
       ],
       "summary": "6 matching item(s):\n• HKG AIA HYROX Hong Kong 7. Jan. 2027 – 10. Jan. 2027 Buy Tickets\n• HKG HYROX Youngstars Hong Kong 9. Jan. 2027 – 10. Jan. 2027 Buy Tickets\n• BKK BYD HYROX Bangkok 11. Feb. 2027 – 14. Feb. 2027 Buy Tickets\n• TPE HYROX Taipei 12. Mar. 2027 – 14. Mar. 2027 Buy Tickets\n• SGP AIA HYROX SINGAPORE 14. May. 2027 – 16. May. 2027 Find out more\n• HKG PUMA HYROX World Championships Hong Kong 10. Jun. 2027 – 13. Jun. 2027 Find out more",
-      "ready": true
+      "ready": true,
+      "fails": 1,
+      "error": "429 Client Error: Too Many Requests for url: https://hyrox.com/find-my-race/"
     },
     "hyrox-kl-news": {
       "seen": [
@@ -88,21 +90,22 @@
         "bb40d1d619",
         "35dc2f3b23",
         "71f4150f22",
+        "47c1bfa820",
         "acdc670ed0",
         "20212b0ade",
         "a48be77b58",
-        "f064bc8bcf",
         "d5d2027461",
         "c6b008db51",
         "bc64e4640b",
+        "934a62d762",
         "ad5c64e568",
         "965c7b01d2",
         "6afbcb21be",
         "39f76bd11f",
-        "934a62d762",
         "0b29ab1a61",
         "48813e7227",
         "4adcf23ee9",
+        "f064bc8bcf",
         "e3ebaebdcf",
         "83136d814c",
         "1c260e64ab",
@@ -111,7 +114,6 @@
         "46c8b671ce",
         "9195952652",
         "68b4ebc2a0",
-        "47c1bfa820",
         "adc70b556b",
         "9f1f0a6b47",
         "515105e51a",
