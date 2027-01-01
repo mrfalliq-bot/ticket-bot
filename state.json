@@ -152,7 +152,9 @@
         "7a33258ea7"
       ],
       "summary": "latest: AirAsia HYROX KL Targets Asia-Pacific Debut Record With 17,000 Racers - Bernama",
-      "ready": true
+      "ready": true,
+      "fails": 1,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=HYROX+Kuala+Lumpur+tickets&hl=en-MY&gl=MY&ceid=MY:en"
     }
   },
   "week": "2026-W53",
